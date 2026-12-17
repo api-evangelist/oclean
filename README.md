@@ -72,15 +72,76 @@ Oclean, founded in 2016, designs smart oral‑care devices such as electric toot
 
 Everything profiled for Oclean is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/oclean/](https://apis.io/providers/oclean/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Oclean API](https://apis.io/apis/oclean/oclean-api/) — API reference for Oclean's platform, exposing GraphQL and MCP endpoints.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Oclean Domain Security](https://apis.io/security/oclean/oclean-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.oclean.com)
+- [Blog](https://www.oclean.com/pages/journal)
+- [Terms of service](https://www.oclean.com/pages/terms-and-conditions)
+- [Privacy policy](https://www.oclean.com/pages/privacy-policy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/oclean/](https://apis.io/providers/oclean/).
+**Kin Score 10.7** — minimal · rubric 0.30.0 · scored 2026-12-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 8.8 |
+| Access clarity | 17.0 |
+
+**Agent readiness 10.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | platform (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/oclean/](https://apis.io/providers/oclean/).
 
 ## How this profile is made
 
